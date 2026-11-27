@@ -11,4 +11,6 @@
 | Day 03 | operators | Done |
 | Day 04 | strings | Done |
 | Day 05 | lists | Done |
-| Day 06 | 
+| Day 06 | tupels | Done |
+| Day 07 | sets | Done |
+| Day 08 |Dictionaries | Done |

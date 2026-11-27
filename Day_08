@@ -1,0 +1,81 @@
+# Creating a dictionary
+
+student = {
+    "name": "Aslah",
+    "age": 18,
+    "course": "Python",
+    "mark": 90
+}
+
+print(student)
+
+
+#Accessing dictionary values
+
+student = {
+    "name": "Aslah",
+    "age": 18,
+    "mark": 90
+}
+
+print(student["name"])
+print(student["age"])
+print(student["mark"])
+
+
+#Adding a new item
+
+student = {
+    "name": "Aslah",
+    "age": 18
+}
+
+student["course"] = "Python"
+
+print(student)
+
+#Updating a value
+
+student = {
+    "name": "Aslah",
+    "age": 18
+}
+
+student["age"] = 19
+
+print(student)
+
+#Removing an item
+
+student = {
+    "name": "Aslah",
+    "age": 18,
+    "mark": 90
+}
+
+student.pop("age")
+
+print(student)
+
+#Using a for loop in a dictionary
+
+student = {
+    "name": "Aslah",
+    "age": 18,
+    "mark": 90
+}
+
+for key, value in student.items():
+    print(key, ":", value)
+
+#Checking whether a key exists
+
+student = {
+    "name": "Aslah",
+    "age": 18
+}
+
+if "name" in student:
+    print("Name exists")
+else:
+    print("Name not found")
